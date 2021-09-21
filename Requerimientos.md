@@ -1,12 +1,23 @@
-| **Código**| Tipo | Descripción ||  Mockup|  Usuario Funcional | **Desarrollador**| 
+# TABLAS DE REQUERIMIENTOS
+
+| **Código**| Tipo | Descripción |  Usuario Funcional | **Desarrollador**| 
 |------------|-------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ01 |Funcional | INTERFAZ(VENTANA) ACCESO La pantalla inicial  tendrá un control de acceso para los usuarios (Administrador único y de visitante), se desea contar con un campo para el usuario y otro para la contraseña y un botón respectivo para salir de la aplicación. | Cesar Cifuentes | Camilo Riaño |
-| RQ02 |Funcional | VENTANA ADMINISTRADOR Esta pantalla contara con los botones de jugador, venta de jugadores Y clubes los cuales tendrán la funcionalidad de permitir el ingreso a los respectivos módulos.  ||![]([![Futbol-Mocukp.png](https://i.postimg.cc/hPsCcQ4W/Futbol-Mocukp.png)](https://postimg.cc/PPLbMx82))| Cesar Cifuentes | Camilo Riaño |
+| RQ02 |Funcional | VENTANA ADMINISTRADOR Esta pantalla contara con los botones de jugador, venta de jugadores Y clubes los cuales tendrán la funcionalidad de permitir el ingreso a los respectivos módulos. | Cesar Cifuentes | Camilo Riaño |
 | RQ03 |Funcional | VENTANA JUGADOR Este módulo me permitirá añadir, modificar, buscar o eliminar la información de un jugador, además se requiere crear un formulario Al momento de seleccionar la opcion de modificar o crear un jugador, donde se pueda ingresar y visualizar los datos del jugador, dicho formulario tendrá los siguientes campos: Id,Fecha Nacimiento, Nombre, Apellido, nacionalidad, teléfono, posición, estatura, peso, club actual, historial deportivo y precio del mercado.| Cesar Cifuentes | Camilo Riaño |
 | RQ04 |Funcional | VENTANA CLUB Este módulo me permitirá escoger un club de la liga y observar la información del club como: Historia y los respectivos jugadores de la plantilla actual del club, los jugadores deben mostrarse con la siguiente información: nombre, posición y meses de contrato. | Cesar Cifuentes | Camilo Riaño |
 | RQ05 |Funcional | VENTANA VENTAS  | Cesar Cifuentes | Camilo Riaño |
 | RQ01 |No Funcional | La aplicación deberá ser desarrollada en lenguaje Java  | Cesar Cifuentes | Camilo Riaño |
 | RQ02 |No Funcional | La aplicación debe contar con una base de datos relacional SQL | Cesar Cifuentes | Camilo Riaño |
 
+# TABLAS DE MOCKUPS
 
 
+| REQ |              MOCKUP             |
+|------------|---------------------------------------------------------------|
+|RQ01|[![VAcceso.png](https://i.postimg.cc/Gt5HxjJn/VAcceso.png)](https://postimg.cc/BP2SqHVm) |
+|RQ02|[![VAdmin.png](https://i.postimg.cc/sf6QzVFH/VAdmin.png)](https://postimg.cc/mh92NWg7)|
+|RQ03|[![VJugador.png](https://i.postimg.cc/HsFrJBkQ/VJugador.png)](https://postimg.cc/2VFkMdv6)|
+|RQ03|[![VForm-Jugador.png](https://i.postimg.cc/wjJ7DL1n/VForm-Jugador.png)](https://postimg.cc/FYrr4fgx) |
+|RQ04|[![VJugador.png](https://i.postimg.cc/HsFrJBkQ/VJugador.png)](https://postimg.cc/2VFkMdv6) |
+|GENERAL|[![Futbol-Mocukp.png](https://i.postimg.cc/hPsCcQ4W/Futbol-Mocukp.png)](https://postimg.cc/PPLbMx82) |
