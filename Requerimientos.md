@@ -1,7 +1,7 @@
-| **Código**| Tipo | Descripción |  Usuario Funcional | **Desarrollador**| 
+| **Código**| Tipo | Descripción ||  Mockup|  Usuario Funcional | **Desarrollador**| 
 |------------|-------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ01 |Funcional | INTERFAZ(VENTANA) ACCESO La pantalla inicial  tendrá un control de acceso para los usuarios (Administrador único y de visitante), se desea contar con un campo para el usuario y otro para la contraseña y un botón respectivo para salir de la aplicación. | Cesar Cifuentes | Camilo Riaño |
-| RQ02 |Funcional | VENTANA ADMINISTRADOR Esta pantalla contara con los botones de jugador, venta de jugadores Y clubes los cuales tendrán la funcionalidad de permitir el ingreso a los respectivos módulos.  | Cesar Cifuentes | Camilo Riaño |
+| RQ02 |Funcional | VENTANA ADMINISTRADOR Esta pantalla contara con los botones de jugador, venta de jugadores Y clubes los cuales tendrán la funcionalidad de permitir el ingreso a los respectivos módulos.  ||![]([![Futbol-Mocukp.png](https://i.postimg.cc/hPsCcQ4W/Futbol-Mocukp.png)](https://postimg.cc/PPLbMx82))| Cesar Cifuentes | Camilo Riaño |
 | RQ03 |Funcional | VENTANA JUGADOR Este módulo me permitirá añadir, modificar, buscar o eliminar la información de un jugador, además se requiere crear un formulario Al momento de seleccionar la opcion de modificar o crear un jugador, donde se pueda ingresar y visualizar los datos del jugador, dicho formulario tendrá los siguientes campos: Id,Fecha Nacimiento, Nombre, Apellido, nacionalidad, teléfono, posición, estatura, peso, club actual, historial deportivo y precio del mercado.| Cesar Cifuentes | Camilo Riaño |
 | RQ04 |Funcional | VENTANA CLUB Este módulo me permitirá escoger un club de la liga y observar la información del club como: Historia y los respectivos jugadores de la plantilla actual del club, los jugadores deben mostrarse con la siguiente información: nombre, posición y meses de contrato. | Cesar Cifuentes | Camilo Riaño |
 | RQ05 |Funcional | VENTANA VENTAS  | Cesar Cifuentes | Camilo Riaño |
@@ -9,4 +9,4 @@
 | RQ02 |No Funcional | La aplicación debe contar con una base de datos relacional SQL | Cesar Cifuentes | Camilo Riaño |
 
 
-[![Futbol-Mocukp.png](https://i.postimg.cc/hPsCcQ4W/Futbol-Mocukp.png)](https://postimg.cc/PPLbMx82)
+
