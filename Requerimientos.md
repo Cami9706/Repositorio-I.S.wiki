@@ -6,7 +6,7 @@
 | RQ02 |Funcional | VENTANA ADMINISTRADOR Esta pantalla contara con los botones de jugador, venta de jugadores Y clubes los cuales tendrán la funcionalidad de permitir el ingreso a los respectivos módulos. | Cesar Cifuentes | Camilo Riaño |
 | RQ03 |Funcional | VENTANA JUGADOR Este módulo me permitirá añadir, modificar, buscar o eliminar la información de un jugador, además se requiere crear un formulario Al momento de seleccionar la opcion de modificar o crear un jugador, donde se pueda ingresar y visualizar los datos del jugador, dicho formulario tendrá los siguientes campos: Id,Fecha Nacimiento, Nombre, Apellido, nacionalidad, teléfono, posición, estatura, peso, club actual, historial deportivo y precio del mercado.| Cesar Cifuentes | Camilo Riaño |
 | RQ04 |Funcional | VENTANA CLUB Este módulo me permitirá escoger un club de la liga y observar la información del club como: Historia y los respectivos jugadores de la plantilla actual del club, los jugadores deben mostrarse con la siguiente información: nombre, posición y meses de contrato. | Cesar Cifuentes | Camilo Riaño |
-| RQ05 |Funcional | VENTANA VENTAS  | Cesar Cifuentes | Camilo Riaño |
+| RQ05 |Funcional | VENTANA VENTAS Este modulo permitirá llevar a cabo las ventas de los jugadores de un club a otro, se ingresara el id o nombre del jugador a la venta, y se podra seleccionar el tipo de la venta, si es por otro jugador o por precio del mercado del jugador | Cesar Cifuentes | Camilo Riaño |
 | RQ01 |No Funcional | La aplicación deberá ser desarrollada en lenguaje Java  | Cesar Cifuentes | Camilo Riaño |
 | RQ02 |No Funcional | La aplicación debe contar con una base de datos relacional SQL | Cesar Cifuentes | Camilo Riaño |
 
