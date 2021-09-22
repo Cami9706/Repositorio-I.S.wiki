@@ -1,3 +1,6 @@
+En el siguiente apartado se encontraran la tabla de los requerimientos del proyecto y una tabla con mockups correspondientes a como se verían las interfaces de dichos requerimientos  
+
+
 # TABLAS DE REQUERIMIENTOS
 
 | **Código**| Tipo | Descripción |  Usuario Funcional | **Desarrollador**| 
