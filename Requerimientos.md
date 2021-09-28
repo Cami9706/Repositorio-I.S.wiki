@@ -1,6 +1,6 @@
 En el siguiente apartado se encontraran la tabla de los requerimientos del proyecto y una tabla con mockups correspondientes a como se verían las interfaces de dichos requerimientos  
 
-([Requerimientos Camilo Riaño.pdf](https://github.com/Cami9706/Repositorio-I.S/files/7247763/Requerimientos.Camilo.Riano.pdf))
+[Requerimientos Oficiales ](https://github.com/Cami9706/Repositorio-I.S/files/7247763/Requerimientos.Camilo.Riano.pdf)
 
 
 # TABLAS DE REQUERIMIENTOS
