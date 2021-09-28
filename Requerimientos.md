@@ -1,5 +1,7 @@
 En el siguiente apartado se encontraran la tabla de los requerimientos del proyecto y una tabla con mockups correspondientes a como se verían las interfaces de dichos requerimientos  
 
+REQUERIMIENTOS OFICIALES()
+
 
 # TABLAS DE REQUERIMIENTOS
 
