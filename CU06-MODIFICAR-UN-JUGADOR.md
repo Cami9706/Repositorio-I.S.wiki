@@ -30,7 +30,7 @@
 | Paso | Solución|
 | -----| ---- |
 | 2. Los datos no son vacíos | 2.1. No busco|
-|  | 2.2. Mensaje en pantalla "Algunos campos se encuentran vacíos"|
+|  | 2.2. Mensaje en pantalla "El campo de búsqueda se encuentra vacío, favor digitar el id del jugador"|
 |  | 2.3. Volver a la pantalla de jugador|
 | 4. Los datos no son vacíos | 4.1. No almaceno  |
 |  | 4.2. Mensaje en pantalla "Algunos campos se encuentran vacíos"|
