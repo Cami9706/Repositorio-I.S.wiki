@@ -1,6 +1,7 @@
 ### Autenticar Administrador.
 ## Identificación
 
+|---------------|---|
 | Campo| Información|
 | -----| ---- |
 | Autor | Camilo Riaño - 29/09/2021 |
