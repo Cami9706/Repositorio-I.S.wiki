@@ -7,7 +7,9 @@
 |[CU05](CU05-ALMACENAR-UN-JUGADOR)|Almacenar un jugador |Alta|
 |[CU06](CU06-MODIFICAR-UN-JUGADOR)|Modificar un jugador |Alta|}
 |[CU07](CU07-BORRAR-UN-JUGADOR)|Borrar / Eliminar un jugador |Alta|
-|[CU08](CU08-SELECCION-CLUB)|Seleccionar un club de liga|Alta|
+|[CU08](CU08-SELECCION-CLUB)|Seleccionar un club de liga |Alta|
+|[CU09](CU08-VENTA-JUGADOR)|Venta de jugadores | Alta|
+
 
 
 
