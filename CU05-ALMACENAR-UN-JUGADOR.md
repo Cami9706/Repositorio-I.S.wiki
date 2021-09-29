@@ -11,7 +11,7 @@
 | Actor | Administrador |
 | Requerimiento  base  | RQ01, RQU2, RQ03|
 | Precondiciones  | Acceder desde el modulo del jugador con opción de "AÑADIR"|
-| Postcondiciones | N/A |
+| Postcondiciones | El jugador se almacena en la base de datos |
 | Mockup| ![VFormJugador](https://user-images.githubusercontent.com/90293345/135307240-f37f6c2a-f540-48e1-adbf-2d6a8c9ee70c.PNG)|
 
 ## Flujo
