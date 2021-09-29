@@ -1,6 +1,6 @@
 |  **Codigo**| **Nombre Corto**| **Prioridad**|
 | -----| ---- |-----|
-|[CU01](CASO1)|Hola|Alta|
+|[CU01](CASO1)|Autenticar Usuario|Alta|
 
 
 
