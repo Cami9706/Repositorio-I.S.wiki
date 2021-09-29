@@ -5,4 +5,5 @@
 | 3 | Ventana donde se realice la transferencia del jugador a otro club.
 | 4 | Tipo de ventas: variables (Opcional), Jugador o trueque (Cambio por otro jugador) 
 
+[Volver](Home)
                   
