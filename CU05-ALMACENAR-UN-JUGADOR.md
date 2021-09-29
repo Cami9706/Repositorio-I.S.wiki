@@ -36,4 +36,4 @@
 |  | 3.2. Mensaje en pantalla "Alguno de los campos no fueron digitados correctamente, por favor validar"|
 |  | 3.3. Volver a la pantalla de acceso|
 
-[Volver](Home)
+[Volver a los casos de uso](CASOS-DE-USO)
