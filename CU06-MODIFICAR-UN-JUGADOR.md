@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ01, RQU2, RQ03|
 | Precondiciones  | N/A |
 | Postcondiciones | Los cambios realizados en la ficha técnica del jugador han sido guardados correctamente en la base de datos |
-| Mockup| ![VFormJugador](https://user-images.githubusercontent.com/90293345/135315611-6cf3e150-97fb-4472-a981-449faceaaf0f.PNG)|
+| Mockup| ![VModificarJugador](https://user-images.githubusercontent.com/90293345/135318904-d53efa43-e8b2-40ed-bc56-b9c174834495.PNG)|
 
 ## Flujo
 
