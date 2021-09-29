@@ -12,7 +12,6 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | Estar registrado correctamente para tener acceso al perfil|
 | Postcondiciones | N/A |
-| :---   |     :---:      | 
 | Mockup| ![VAcceso](https://user-images.githubusercontent.com/90293345/135296988-8be8df1e-8540-40c9-9921-62aa06e76c16.PNG)|
 
 ## Flujo
