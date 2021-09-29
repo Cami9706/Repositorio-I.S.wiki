@@ -8,7 +8,7 @@
 | Descripción | Persistir la información de los clubes, el club se selecciona dentro de una lista de 20 clubes registrados en la liga, y mostrara la respectiva historia del club y los jugadores actuales de la plantilla con una información especifica.|
 | Datos entrada| N/A|
 | Datos salida| Historia, Nombre Jugador, Posición y meses de contrato  |
-| Actor | Administrador |
+| Actor | Administrador - Visitante |
 | Requerimiento  base  | RQ01,RQ02|
 | Precondiciones  | Cargar la lista de los 20 clubes|
 | Postcondiciones | Mostrar Información del club |
