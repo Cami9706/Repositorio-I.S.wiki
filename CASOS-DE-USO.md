@@ -1,6 +1,6 @@
 |  **Codigo**| **Nombre Corto**| **Prioridad**|
 | -----| ---- |-----|
-|[CU01](CASO1)|Autenticar Usuarios |Alta|
+|[CU01](CU01 AUTENTICAR ADMINISTRADOR)|Autenticar Usuarios |Alta|
 
 
 
