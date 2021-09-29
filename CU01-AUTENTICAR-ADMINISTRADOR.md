@@ -1,4 +1,4 @@
-### Almacenar un destino de viaje
+### Autenticar Administrador.
 ## Identificación
 
 | Campo| Información|
