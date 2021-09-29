@@ -1,3 +1,8 @@
+# Diagrama general de los Casos de uso 
+
+
+![CASOS DE USOS](https://user-images.githubusercontent.com/90293345/135325079-4d41d072-4f54-407a-b6e7-7b3e43506218.png)
+
 |  **Codigo**| **Nombre Corto**| **Prioridad**|
 | -----| ---- |-----|
 |[CU01](CU01-AUTENTICAR-ADMINISTRADOR)|Autenticar Administrador |Alta|
