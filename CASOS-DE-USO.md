@@ -1,3 +1,3 @@
 |  **Codigo**| **Nombre Corto**| **Prioridad**|
 | -----| ---- |-----|
-|[CU01](CASO1)|Hola|Alta|
+|[CU01]()|Hola|Alta|
