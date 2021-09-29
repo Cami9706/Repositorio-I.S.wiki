@@ -34,3 +34,5 @@
 | 4. Los datos no son correctos| 4.1. No digito datos correctamente|
 |  | 3.2. Mensaje en pantalla "Nombre de usuario o contraseña incorrecta, favor validar nuevamente"|
 |  | 3.3. Volver a la pantalla de acceso|
+
+[Volver](Home)
