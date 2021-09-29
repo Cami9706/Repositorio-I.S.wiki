@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Camilo Riaño - 29/09/2021 |
 | Nombre | Opciones Administrador|
-| Descripción | El Usuario administrador debe seleccionar uno de los módulos a los cuales tiene permisos de ingreso que se mostraran en la pantalla del administrador.   |
+| Descripción | El Usuario administrador debe seleccionar uno de los módulos a los cuales tiene permisos de ingreso los cuales se mostraran en la pantalla del administrador.   |
 | Datos entrada| N/A |
 | Datos salida| N/A |
 | Actor | Administrador |
