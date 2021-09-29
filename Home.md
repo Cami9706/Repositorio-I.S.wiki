@@ -4,9 +4,10 @@ Crear un programa que tenga los jugadores de una liga de fútbol, con sus 20 clu
 
 ## FASE DE ANALISIS
 
+* [Casos de uso](https://github.com/Cami9706/Repositorio-I.S/wiki/CASOS-DE-USO)
 * [Requisitos](https://github.com/Cami9706/Repositorio-I.S/wiki/Requisitos)
 * [Requerimientos](https://github.com/Cami9706/Repositorio-I.S/wiki/Requerimientos)
-* [Casos de uso](https://github.com/Cami9706/Repositorio-I.S/wiki/CASOS-DE-USO)
+
 
 
 
