@@ -3,24 +3,24 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Vinni - 28/09/2021 |
-| Nombre | Autenticar docente |
-| Descripción | Se debe autenticar un docente con un correo electrónico y una clave de mínimo 8 caracteres. Si se autentica lo redirige a la pantalla de opciones de docente, si no lo deja en la pantalla de autenticación y presenta mensaje en pantalla "Verifique correo y clave, intente de nuevo"  |
-| Datos entrada| correo del docente, clave |
+| Autor | Camilo Riaño - 29/09/2021 |
+| Nombre | Autenticar Administrador|
+| Descripción | Se debe autenticar a un único administrador con un nombre de usuario y una clave de mínimo 8 caracteres. Si se autentica lo redirige a la pantalla de opciones del administrador, si no lo deja en la pantalla de autenticación y presenta mensaje en pantalla "Verifique nombre de usuario y clave, intente de nuevo"  |
+| Datos entrada| usuario del administrador, clave |
 | Datos salida| N/A |
-| Actor | docente|
-| Requerimiento  base  | RQ02|
+| Actor | Administrador |
+| Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| Se llega haciendo click en el botón registrar viaje. !![pizarra](https://user-images.githubusercontent.com/90293345/135187265-99d0ddc8-8683-4fa8-b611-e08ad480ea30.png)|
+| Mockup| ![VAcceso](https://user-images.githubusercontent.com/90293345/135296988-8be8df1e-8540-40c9-9921-62aa06e76c16.PNG)|
 
 ## Flujo
 
 | Actor | Sistema|
 | -----| ---- |
 | 1. Digita los datos |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que las fechas sean mayores a hoy|
+| 2. Hacer click sobre botón "INGRESAR"| 3. Validar que los datos no estén vacíos  |
+| | 4. Validar que los datos estén digitados correctamente |
 | | 5. Persistir la información, y devolver mensaje de éxito |
 | | 6. Mostrar en pantalla el mensaje de éxito |
 
@@ -30,4 +30,7 @@
 | -----| ---- |
 | 3. Los datos no son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de almacenar|
+|  | 3.3. Volver a la pantalla de acceso|
+| 4. Los datos no son correctos| 4.1. No digito datos correctamente|
+|  | 3.2. Mensaje en pantalla "Nombre de usuario o contraseña incorrecta, favor validar nuevamente"|
+|  | 3.3. Volver a la pantalla de acceso|
