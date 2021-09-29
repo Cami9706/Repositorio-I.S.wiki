@@ -10,7 +10,7 @@
 | Datos salida| N/A |
 | Actor | Administrador |
 | Requerimiento  base  | RQ01, RQU2, RQ03|
-| Precondiciones  | N/A |
+| Precondiciones  | El jugador a modificar debe estar almacenado en la base de datos |
 | Postcondiciones | Los cambios realizados en la ficha técnica del jugador han sido guardados correctamente en la base de datos |
 | Mockup| ![VModificarJugador](https://user-images.githubusercontent.com/90293345/135318904-d53efa43-e8b2-40ed-bc56-b9c174834495.PNG)|
 
