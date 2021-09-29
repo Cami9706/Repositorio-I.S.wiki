@@ -4,7 +4,7 @@
 |[CU02](CU02-AUTENTICAR-VISITANTE)|Autenticar Visitantes |Media|
 |[CU03](CU03-OPCIONES-ADMINISTRADOR)|Opciones del administrador |Alta|
 |[CU04](CU04-MODULO-DEL-JUGADOR)|Modulo del jugador |Alta|
-|[CU05](CU05-CREACION-DEL-JUGADOR)|Creación del jugador |Alta|
+|[CU05](CU05-ALMACENAR-UN-JUGADOR)|Almacenar un jugador |Alta|
 
 
 
