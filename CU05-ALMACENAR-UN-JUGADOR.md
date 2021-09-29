@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ01, RQU2, RQ03|
 | Precondiciones  | Acceder desde el modulo del jugador con opción de "GUARDAR"|
 | Postcondiciones | El jugador se almacena en la base de datos |
-| Mockup| ![VFormJugador](https://user-images.githubusercontent.com/90293345/135307240-f37f6c2a-f540-48e1-adbf-2d6a8c9ee70c.PNG)|
+| Mockup| ![VAñadirJugador](https://user-images.githubusercontent.com/90293345/135318495-13aeaa62-3f71-400d-bd26-e81a35599b85.PNG)|
 
 ## Flujo
 
