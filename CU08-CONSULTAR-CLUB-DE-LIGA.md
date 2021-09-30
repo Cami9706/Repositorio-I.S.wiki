@@ -5,13 +5,13 @@
 | -----| ---- |
 | Autor | Camilo Riaño - 29/09/2021 |
 | Nombre | Seleccionar información de un club.|
-| Descripción | Persistir la información de los clubes, el club se selecciona dentro de una lista de 20 clubes registrados en la liga, y mostrara la respectiva historia del club y los jugadores actuales de la plantilla con una información especifica.|
+| Descripción | Consultar la información de los clubes, el club se selecciona dentro de una lista de 20 clubes registrados en la liga, y mostrara la respectiva historia del club y los jugadores actuales de la plantilla con una información especifica.|
 | Datos entrada| N/A|
 | Datos salida| Historia, Nombre Jugador, Posición y meses de contrato  |
 | Actor | Administrador - Visitante |
 | Requerimiento  base  | RQ01,RQ02|
 | Precondiciones  | Cargar la lista de los 20 clubes|
-| Postcondiciones | Mostrar Información del club |
+| Postcondiciones | N/A |
 | Mockup| ![VClubes](https://user-images.githubusercontent.com/90293345/135320393-c578f406-d18b-47d1-b854-f6eadbfa1a43.PNG)
 |
 
