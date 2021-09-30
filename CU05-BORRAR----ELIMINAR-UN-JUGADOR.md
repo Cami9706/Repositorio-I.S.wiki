@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Camilo Riaño - 29/09/2021 |
 | Nombre | Borrar Eliminar un jugador|
-| Descripción | En esta caso, el administrador podrá borrar toda la información de un jugador  |
+| Descripción | En esta caso, el administrador podrá borrar toda la información que se tenga del jugador,  Identificador único, numero de documento, Fecha Nacimiento, Nombres, Apellidos, nacionalidad, teléfono, posición, estatura, peso, club actual, tiempo de contrato en meses, historial deportivo y precio del mercado. |
 | Datos entrada |N/A |
 | Datos salida| N/A |
 | Actor | Administrador |
