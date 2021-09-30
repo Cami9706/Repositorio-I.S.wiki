@@ -9,9 +9,9 @@
 | Datos entrada| Identificador único, numero de documento, Fecha Nacimiento, Nombres, Apellidos, nacionalidad, teléfono, posición, estatura, peso, club actual, tiempo de contrato en meses, historial deportivo y precio del mercado. |
 | Datos salida| N/A |
 | Actor | Administrador |
-| Requerimiento  base  | RQ01, RQU2, RQ03|
-| Precondiciones  | Acceder desde el modulo del jugador con opción de "GUARDAR"|
-| Postcondiciones | El jugador se almacena en la base de datos |
+| Requerimiento  base  | RQ03|
+| Precondiciones  | Acceder desde el modulo del jugador |
+| Postcondiciones | N/A|
 | Mockup| ![VAñadirJugador](https://user-images.githubusercontent.com/90293345/135318495-13aeaa62-3f71-400d-bd26-e81a35599b85.PNG)|
 
 ## Flujo
