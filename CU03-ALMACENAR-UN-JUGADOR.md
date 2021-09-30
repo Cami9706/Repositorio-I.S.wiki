@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Camilo Riaño - 29/09/2021 |
 | Nombre | Almacenar un jugador|
-| Descripción | Se deberá llenar los campos correspondientes al formulario para la creación de un jugador y persistir la información del mismo. Todos los campos deben estar diligenciados en su totalidad, ya que no podrá hacer falta ninguno de estos puesto que son importantes para la ficha tecnica del jugador. |
+| Descripción | Se deberá llenar los campos correspondientes al formulario para la creación de un jugador:  Identificador único, numero de documento, Fecha Nacimiento, Nombres, Apellidos, nacionalidad, teléfono, posición, estatura, peso, club actual, tiempo de contrato en meses, historial deportivo y precio del mercado y persistir la información del mismo. Todos los campos deben estar diligenciados en su totalidad, ya que no podrá hacer falta ninguno de estos puesto que son importantes para la ficha tecnica del jugador. |
 | Datos entrada| Identificador único, numero de documento, Fecha Nacimiento, Nombres, Apellidos, nacionalidad, teléfono, posición, estatura, peso, club actual, tiempo de contrato en meses, historial deportivo y precio del mercado. |
 | Datos salida| N/A |
 | Actor | Administrador |
