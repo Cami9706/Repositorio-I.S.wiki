@@ -6,7 +6,7 @@
 |[CU02](CU02-AUTENTICAR-VISITANTE)|Autenticar Visitantes |Media|
 |[CU03](CU03-ALMACENAR-UN-JUGADOR)|Almacenar un jugador |Alta|
 |[CU04](CU04-MODIFICAR-UN-JUGADOR)|Modificar un jugador |Alta|}
-|[CU05](CU05-BORRAR-UN-JUGADOR)|Borrar / Eliminar un jugador |Alta|
+|[CU05](CU05-BORRAR-/-ELIMINAR-UN-JUGADOR)|Borrar / Eliminar un jugador |Alta|
 |[CU06](CU06-CONSULTAR-CLUB-DE-LIGA)|Consultar club de liga |Alta|
 |[CU07](CU07-VENTA-JUGADOR)|Venta de jugadores | Alta|
 
