@@ -4,9 +4,9 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Camilo Riaño - 29/09/2021 |
-| Nombre | Borrar un jugador|
+| Nombre | Borrar Eliminar un jugador|
 | Descripción | En esta caso, el administrador podrá borrar toda la información de un jugador  |
-| Datos entrada|N/A |
+| Datos entrada |N/A |
 | Datos salida| N/A |
 | Actor | Administrador |
 | Requerimiento  base  | RQ01, RQU2, RQ03|
