@@ -4,8 +4,8 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Camilo Riaño - 29/09/2021 |
-| Nombre | Seleccionar información de un club.|
-| Descripción | Consultar la información de los clubes, el club se selecciona dentro de una lista de 20 clubes registrados en la liga, y mostrara la respectiva historia del club y los jugadores actuales de la plantilla con una información especifica.|
+| Nombre | Consultar club de liga.|
+| Descripción | Consultar la información de los clubes, el club se selecciona dentro de una lista de 20 clubes registrados en la liga, y mostrara la respectiva historia del club y los jugadores actuales de la plantilla con una información especifica como nombre del jugador, posición y meses de contrato que tiene con el club.|
 | Datos entrada| N/A|
 | Datos salida| Historia, Nombre Jugador, Posición y meses de contrato  |
 | Actor | Administrador - Visitante |
