@@ -9,9 +9,9 @@
 | Datos entrada| N/A|
 | Datos salida| Historia, Nombre Jugador, Posición y meses de contrato  |
 | Actor | Administrador - Visitante |
-| Requerimiento  base  | RQ01,RQ02|
+| Requerimiento  base  | RQ04|
 | Precondiciones  | Cargar la lista de los 20 clubes|
-| Postcondiciones | N/A |
+| Postcondiciones | Mostrar Información del club consultado |
 | Mockup| ![VClubes](https://user-images.githubusercontent.com/90293345/135320393-c578f406-d18b-47d1-b854-f6eadbfa1a43.PNG)
 |
 
