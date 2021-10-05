@@ -23,6 +23,7 @@
 | | 4. Validar que los datos estén digitados correctamente |
 | | 5. Persistir la información, y devolver mensaje de éxito |
 | | 6. Mostrar en pantalla el mensaje de éxito |
+| | 7. Ingresar a la ventana de Clubes|
 
 ## Excepciones
 
