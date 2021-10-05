@@ -11,7 +11,7 @@
 | Actor | Administrador |
 | Requerimiento  base  | RQ01, RQU2, RQ03|
 | Precondiciones  | Acceder desde el modulo del jugador con opción de "RETIRAR"|
-| Postcondiciones | Se retirara la información del jugador en la base de datos |
+| Postcondiciones | N/A |
 | Mockup| ![VRetirarJugador](https://user-images.githubusercontent.com/90293345/135317421-8e636ccf-be32-4627-97b6-833b9116681d.PNG) |
 
 ## Flujo
