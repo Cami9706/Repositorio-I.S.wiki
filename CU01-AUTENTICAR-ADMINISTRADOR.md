@@ -19,11 +19,11 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Digita los datos |  |
-| 2. Hacer click sobre botón "INGRESAR"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que los datos estén digitados correctamente |
-| | 5. Persistir la información, y devolver mensaje de éxito |
-| | 6. Mostrar en pantalla el mensaje de éxito |
-| | 7. Ingresar a la ventana del perfil administrador |
+| 2. Hacer click sobre botón "INGRESAR"| 2.1 Validar que los datos no estén vacíos  |
+| | 2.2 Validar que los datos estén digitados correctamente |
+| | 2.3 Persistir la información, y devolver mensaje de éxito |
+| | 2.4 Mostrar en pantalla el mensaje de éxito |
+| | 2.5 Ingresar a la ventana del perfil administrador |
 
 ## Excepciones
 
