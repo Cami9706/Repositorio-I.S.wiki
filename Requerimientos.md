@@ -27,6 +27,6 @@ En el siguiente apartado se encontraran la tabla de los requerimientos del proye
 |RQ03|[![VJugador.png](https://i.postimg.cc/HsFrJBkQ/VJugador.png)](https://postimg.cc/2VFkMdv6)|
 |RQ03|[![VForm-Jugador.png](https://i.postimg.cc/wjJ7DL1n/VForm-Jugador.png)](https://postimg.cc/FYrr4fgx) |
 |RQ04|[![VClubes.png](https://i.postimg.cc/VLJSL3mf/VClubes.png)](https://postimg.cc/xcSj6pXh)  |
-|GENERAL|[![Futbol-Mocukp.png](https://i.postimg.cc/hPsCcQ4W/Futbol-Mocukp.png)](https://postimg.cc/PPLbMx82) |
+|GENERAL|![futbol mocukp general](https://user-images.githubusercontent.com/90293345/138162696-d691ab4a-db0d-4833-b458-6ea5ac785066.png)|
 
 [Volver](Home)
