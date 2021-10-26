@@ -16,6 +16,7 @@ En el siguiente apartado se encontraran la tabla de los requerimientos del proye
 | RQ05 |Funcional | PENDIENTE El modulo de ventas permitirá ingresar el nombre del jugador a la venta, se debe seleccionar el tipo de venta que se llevara a cabo, ya sea por intercambio+Monto o por precio del mercado, y posteriormente seleccionar el club al cual será vendido dicho jugador.   | Cesar Cifuentes | Camilo Riaño |
 | RQ01 |No Funcional | La aplicación deberá ser desarrollada en lenguaje Java  | Cesar Cifuentes | Camilo Riaño |
 | RQ02 |No Funcional | La aplicación debe contar con una base de datos relacional SQL | Cesar Cifuentes | Camilo Riaño |
+| RQ03 |No Funcional | La aplicación debe ser manejada Stand alone, con las ventanas requeridas por el cliente| Cesar Cifuentes | Camilo Riaño |
 
 # TABLAS DE MOCKUPS
 
