@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Camilo Riaño - 29/09/2021 |
 | Nombre | Autenticar Administrador|
-| Descripción | Se debe autenticar a un único administrador con un nombre de usuario y una clave de mínimo 8 caracteres. Si se autentica lo redirige a la pantalla de opciones del administrador, si no lo deja en la pantalla de autenticación y presenta mensaje en pantalla "Verifique nombre de usuario y clave, intente de nuevo"  |
+| Descripción | Se debe autenticar a un único administrador con un nombre de usuario y una clave. Si se autentica lo redirige a la pantalla de opciones del administrador, si no lo deja en la pantalla de autenticación y presenta mensaje en pantalla "Verifique nombre de usuario y clave, intente de nuevo"  |
 | Datos entrada| usuario del administrador, clave |
 | Datos salida| N/A |
 | Actor | Administrador |
