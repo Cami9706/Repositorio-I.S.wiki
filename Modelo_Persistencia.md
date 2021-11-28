@@ -9,4 +9,9 @@ Club:  Historia del club y los jugadores relacionados a dicho club.
 
 Ventas: Contemplara 2 tipos de ventas las cuales serán intercambio+Monto o por precio del mercado.
 
+
+# MODELO ENTIDAD RELACIÓN
+
+![E-R](https://user-images.githubusercontent.com/90293345/143775104-e55f436d-7231-42dd-b7de-8d0a79c7cbe5.PNG)
+
 [Volver](Home)
